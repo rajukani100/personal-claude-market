@@ -1,0 +1,16 @@
+{
+  "name": "rajukani100-personal-claude-market",
+  "description": "Skills and plugins for Claude Code — security, mobile pentest, and more",
+  "skills": [
+    {
+      "name": "frida-gadget-android",
+      "description": "Inject Frida Gadget into Android APKs for dynamic instrumentation without a rooted device",
+      "url": "https://github.com/rajukani100/personal-claude-market",
+      "path": "skills/frida-gadget-android",
+      "version": "1.0.0",
+      "tags": ["android", "frida", "pentest", "security", "mobile"]
+    }
+  ],
+  "plugins": [
+  ]
+}
