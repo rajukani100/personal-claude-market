@@ -1,8 +1,13 @@
+---
+name: frida-gadget-android
+description: Inject Frida Gadget into Android APKs for dynamic instrumentation without a rooted device. Use when Codex or Claude needs to patch Java, Kotlin, or Flutter Android APKs with Frida Gadget, choose between objection and manual apktool/smali injection, handle ABI coverage, rebuild and sign APKs, or troubleshoot gadget loading and attach issues.
+---
+
 # Frida Gadget Android Setup
 
 Inject Frida Gadget into an Android APK (Java/Kotlin or Flutter) for dynamic instrumentation without a rooted device. Output is a ready-to-use patched APK — no device connection required during patching.
 
-> **Living skill:** During execution, if you discover a new failure mode, a working technique not covered here, an edge case, or a better approach — ask the user: *"I found something worth adding to the skill — want me to update it?"* If yes, update this file at `/home/raj/.claude/skills/frida-gadget-android.md` immediately.
+> **Living skill:** During execution, if you discover a new failure mode, a working technique not covered here, an edge case, or a better approach — ask the user: *"I found something worth adding to the skill — want me to update it?"* If yes, update this `SKILL.md` file immediately.
 
 ---
 

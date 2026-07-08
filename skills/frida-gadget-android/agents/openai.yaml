@@ -1,0 +1,4 @@
+interface:
+  display_name: "Frida Gadget Android"
+  short_description: "Patch Android APKs with Frida Gadget"
+  default_prompt: "Use $frida-gadget-android to patch this Android APK with Frida Gadget and produce a signed APK."

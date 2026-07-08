@@ -1,6 +1,6 @@
 {
   "name": "rajukani100-personal-claude-market",
-  "description": "Skills and plugins for Claude Code — security, mobile pentest, and more",
+  "description": "Skills and plugins for Claude Code and Codex — security, mobile pentest, and more",
   "skills": [
     {
       "name": "frida-gadget-android",

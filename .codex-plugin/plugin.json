@@ -1,0 +1,24 @@
+{
+  "name": "personal-claude-market",
+  "version": "1.0.0",
+  "description": "Security and mobile pentest skills for Claude Code and Codex",
+  "author": {
+    "name": "rajukani100",
+    "url": "https://github.com/rajukani100"
+  },
+  "repository": "https://github.com/rajukani100/personal-claude-market",
+  "keywords": ["android", "frida", "pentest", "security", "mobile"],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Personal Claude Market",
+    "shortDescription": "Security and mobile pentest skills",
+    "longDescription": "A personal skill collection for Android security workflows, mobile pentesting, and dynamic instrumentation with Frida.",
+    "developerName": "rajukani100",
+    "category": "Developer Tools",
+    "capabilities": ["Write"],
+    "websiteURL": "https://github.com/rajukani100/personal-claude-market",
+    "defaultPrompt": [
+      "Patch an Android APK with Frida Gadget."
+    ]
+  }
+}
